@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="242" viewBox="0 0 1040 242" role="img" aria-labelledby="title desc">
+  <title id="title">Likepad</title>
+  <desc id="desc">A Solana Chrome extension. A pointer taps an orbiting pink pixel heart.</desc>
+  <style>
+    text { font-family: "Courier New", monospace; fill: #f5e5bf }
+    .name { font: 900 79px Arial, Helvetica, sans-serif; letter-spacing: -5px }
+    .small { font-size: 19px; letter-spacing: 1px; fill: #d7ad6a }
+    .copy { font-size: 25px; letter-spacing: -0.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mouse { animation: point 6s ease-in-out infinite }
+      .heart { transform-origin: 791px 122px; animation: beat 6s ease-out infinite }
+      .spark { transform-origin: 791px 122px; animation: spark 6s ease-out infinite }
+      .orbit { animation: track 21s linear infinite }
+      @keyframes point {
+        0%,16%,80%,100% {transform:translate(27px,10px)}
+        32%,53% {transform:translate(0)}
+        36% {transform:translate(-5px,-4px)}
+      }
+      @keyframes beat {
+        0%,31%,48%,100% {transform:scale(1)}
+        36% {transform:scale(.92)}
+        40% {transform:scale(1.1)}
+      }
+      @keyframes spark {
+        0%,34%,54%,100% {opacity:0}
+        35% {opacity:0;transform:scale(.68)}
+        40% {opacity:1}
+        54% {opacity:0;transform:scale(1.34)}
+      }
+      @keyframes track { to {stroke-dashoffset:-180} }
+    }
+  </style>
+  <defs>
+    <radialGradient id="sky" cx="76%" cy="51%" r="68%">
+      <stop stop-color="#3d2624"/><stop offset=".45" stop-color="#1b1d14"/><stop offset="1" stop-color="#11150f"/>
+    </radialGradient>
+    <linearGradient id="pink" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ff8391"/><stop offset=".52" stop-color="#ff4082"/><stop offset="1" stop-color="#f41267"/>
+    </linearGradient>
+    <pattern id="dot" width="17" height="17" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#dfac77" opacity=".21"/>
+    </pattern>
+    <pattern id="scan" width="6" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 0H6" stroke="#200e18" stroke-width="2" opacity=".52"/>
+    </pattern>
+    <path id="pixel" d="M704 76h20V56h46v20h40V56h46v20h20v60h-20v18h-22v17h-22v18h-44v-18h-22v-17h-22v-18h-20Z"/>
+    <path id="star" d="M0 -12L2 -2 11 0 2 2 0 12 -2 2 -11 0 -2 -2Z"/>
+  </defs>
+  <rect width="1040" height="242" rx="14" fill="url(#sky)"/>
+  <rect x="515" width="525" height="242" rx="14" fill="url(#dot)"/>
+  <g fill="none" stroke="#dbad69" transform="rotate(-15 790 120)">
+    <ellipse cx="790" cy="120" rx="257" ry="55" opacity=".55"/>
+    <ellipse cx="790" cy="120" rx="286" ry="70" stroke-dasharray="5 10" class="orbit" opacity=".65"/>
+    <ellipse cx="790" cy="120" rx="215" ry="46" opacity=".26"/>
+    <circle cx="551" cy="100" r="5" fill="#edc885"/>
+    <circle cx="954" cy="162" r="4" fill="#f09a77"/>
+  </g>
+  <g fill="#ecce89">
+    <use href="#star" x="635" y="69"/><use href="#star" x="955" y="163"/>
+    <use href="#star" transform="translate(603 200) scale(.65)"/>
+    <use href="#star" transform="translate(910 39) scale(.65)"/>
+  </g>
+  <g class="heart">
+    <use href="#pixel" fill="#7d183c" y="9"/>
+    <use href="#pixel" fill="url(#pink)"/>
+    <use href="#pixel" fill="url(#scan)"/>
+    <path d="M717 102V87H737V68H754" stroke="#ffb9af" fill="none" stroke-width="8"/>
+  </g>
+  <path class="spark" d="M689 81l-16 -9M706 56l-10 -12M793 49V34M875 65l13 -14M894 106l16 -3M726 175l-12 12M687 133l-15 3" stroke="#fce9b0" stroke-width="4" fill="none"/>
+  <path class="mouse" d="M812 116l81 49 -34 3 23 38 -19 10 -22 -38 -19 23Z" fill="#10110d" stroke="#fff3cc" stroke-width="6" stroke-linejoin="round"/>
+  <text x="45" y="54" class="small">SOLANA  /  CHROME EXTENSION</text>
+  <text x="40" y="138" class="name">likepad</text>
+  <text x="44" y="199" class="copy">Like a post. Launch a coin.</text>
+  <path d="M984 54l23 -23m-23 0h23v23" stroke="#f5e5bf" stroke-width="3" fill="none"/>
+</svg>

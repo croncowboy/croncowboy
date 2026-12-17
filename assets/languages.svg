@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="132" viewBox="0 0 1040 132">
+  <title>Likepad v0.3.1 · GitHub language breakdown</title>
+  <desc>JavaScript 68.4%, HTML 15.3%, CSS 13.9%, Python 2.3%. Rounded by bytes at 4d14f32.</desc>
+  <style>
+    text {font:21px "Courier New",monospace;fill:#eddcba}
+    .heading {font-size:18px;letter-spacing:1.2px;fill:#b6b897}
+    .muted {fill:#d1c6a5}
+  </style>
+  <rect width="1040" height="132" rx="14" fill="#141710"/>
+  <text x="39" y="35" class="heading">LANGUAGES BY SOURCE BYTES</text>
+  <text x="1001" y="35" class="heading" text-anchor="end">LIKEPAD / 0.3.1</text>
+  <g class="bars">
+    <rect x="39" y="52" width="649" height="13" rx="3" fill="#e6ac48"/>
+    <rect x="692" y="52" width="145" height="13" rx="3" fill="#df8057"/>
+    <rect x="841" y="52" width="133" height="13" rx="3" fill="#aaca95"/>
+    <rect x="978" y="52" width="23" height="13" rx="3" fill="#c2b9dc"/>
+  </g>
+  <circle cx="46" cy="94" r="6" fill="#e6ac48"/><text x="65" y="101">JavaScript <tspan class="muted">68.4%</tspan></text>
+  <circle cx="335" cy="94" r="6" fill="#df8057"/><text x="354" y="101">HTML <tspan class="muted">15.3%</tspan></text>
+  <circle cx="580" cy="94" r="6" fill="#aaca95"/><text x="599" y="101">CSS <tspan class="muted">13.9%</tspan></text>
+  <circle cx="818" cy="94" r="6" fill="#c2b9dc"/><text x="837" y="101">Python <tspan class="muted">2.3%</tspan></text>
+</svg>
