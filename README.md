@@ -2,10 +2,10 @@
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;size=22&amp;duration=2600&amp;pause=1500&amp;color=9945FF&amp;center=true&amp;vCenter=true&amp;width=420&amp;height=50&amp;lines=solana+developer;web3+dev;building+onchain+tools" alt="cron · solana developer · web3 dev" width="420">
 </p>
 
-<p align="center"><samp>building onchain tools for solana</samp></p>
+<p align="center"><samp>web3 development · infrastructure · automation</samp></p>
 
 <p align="center">
-  <a href="https://github.com/croncowboy/likepad"><img src="https://img.shields.io/badge/likepad-181B23?style=flat&amp;logo=github&amp;logoColor=white" alt="Likepad"></a>
+  <a href="https://github.com/croncowboy?tab=repositories"><img src="https://img.shields.io/badge/repositories-181B23?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub repositories"></a>
   &nbsp;
   <a href="https://x.com/croncowboy"><img src="https://img.shields.io/badge/%40croncowboy-000000?style=flat&amp;logo=x&amp;logoColor=white" alt="@croncowboy on X"></a>
   &nbsp;
@@ -16,7 +16,7 @@
 
 ```
 > 10+ years in software infrastructure
-> now building wallets, browser extensions and automation on solana
+> i build onchain tools and automate repetitive work
 ```
 
 ---
