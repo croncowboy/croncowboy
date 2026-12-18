@@ -44,7 +44,7 @@
       <p>
         <a href="https://github.com/croncowboy/likepad"><img src="https://img.shields.io/badge/source-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="source"></a>
         &nbsp;
-        <a href="https://github.com/croncowboy/likepad#try-it-in-chrome"><img src="https://img.shields.io/badge/try_test_mode-9945FF?style=for-the-badge" alt="try test mode"></a>
+        <a href="https://chromewebstore.google.com/detail/likepad/pofekmkenkbijefemmfnkklblkkaccke"><img src="https://img.shields.io/badge/Add_to_Chrome-9945FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Add Likepad to Chrome"></a>
       </p>
     </td>
   </tr>
